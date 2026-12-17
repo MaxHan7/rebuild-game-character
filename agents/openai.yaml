@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色概念图建模与镜头复核"
+  short_description: "从角色原画制作可编辑的三维面部、头发和装饰，复核灯光、动作与引擎交接"
+  default_prompt: "使用 $rebuild-game-character，按参考图和目标机位制作可动角色，回到引擎核对关键动作和光影。"
