@@ -28,6 +28,8 @@ gh repo clone MaxHan7/rebuild-game-character "$HOME/.codex/skills/rebuild-game-c
 
 可按项目情况选用 [Humanoit](https://github.com/azakhary/humanoit) 的形变工具。先核对分件、坐标与拓扑。各个求解器都需要用实际人物单独验证。外观开发另见[灯光复核](references/portrait-light.md)。
 
+[人物近景漏检复核](references/portrait-review.md)提供正面双侧采样样例、眉眼鼻口与动态接触检查。用 `scripts/portrait_coverage.py` 区分漏量和遮挡。
+
 ## 脚本与测试
 
 建议使用 Python 3.12 虚拟环境。在仓库根目录运行以下命令。
